@@ -1,0 +1,28 @@
+controller - ansible installed
+inventory file - stores info about managed hosts
+ansible.cfg - configuration file
+module - reusable prepared work.
+playbook - stores information of  work. ( written in yaml ).
+
+ansible.bultin.yum
+1.yum - module name
+2.ansible.builtin - collection
+
+community ansible
+1.open source.
+2.maintained by community.
+3.install and manage everything with yourself.
+4.only cli
+5.ansible-core
+
+Red hat ansible automation platform.
+1.enterprise product of redhat.
+2.paid subscription.
+3.full support.
+4.cli_gui\
+5.ansible-navigator
+
+ansible-navigator
+ansible-navigator run playbook.yml
+it is a container image with everything pre-installed.
+
